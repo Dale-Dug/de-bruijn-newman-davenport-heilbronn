@@ -1,6 +1,6 @@
 # The exact de Bruijn–Newman constant of the Davenport–Heilbronn function
 
-Dale James Raymond · 3 December 2026 · Version 1.0.1
+Dale James Raymond · 7 December 2026 · Version 1.1.0
 
 The preprint identifies the de Bruijn–Newman constant of the Davenport–Heilbronn function with its last double-zero time. In the paper’s wide heat normalisation,
 
@@ -12,9 +12,9 @@ The contribution is the global exclusion: the proof shows that no quartet at any
 
 ## Paper and verification
 
-- [Zenodo record and permanent citation](https://doi.org/10.5281/zenodo.24765246)
-- [Paper (PDF)](https://zenodo.org/records/24765246/files/Exact_Newman_Constant_Davenport_Heilbronn_v1_0_1.pdf)
-- [Complete reproducibility archive](https://zenodo.org/records/24765246/files/Exact_Newman_Constant_Davenport_Heilbronn_v1_0_1.zip): TeX, data, computational certificates and verification instructions.
-- [Standalone TeX package](https://zenodo.org/records/24765246/files/Exact_Newman_Constant_Davenport_Heilbronn_Hexagon_Source_v1_0_1.zip)
+- [Zenodo v1.1.0: revised paper, LaTeX source and computational supplement](https://doi.org/10.5281/zenodo.24926720)
+- [Zenodo v1.0.1: original paper and frozen reproducibility archive](https://doi.org/10.5281/zenodo.24765246)
+
+Version 1.1.0 clarifies the passage from the polynomial flows to the full heat flow in Theorem 8.4, updates related work, and acknowledges Pedro J. Cáceres for checking that argument. The result and computational certificates are unchanged. Read the standalone revised PDF; the unchanged supplement retains the earlier PDF for reproducibility.
 
 The marked-quartet contraction method was developed in the companion [Epstein zeta paper](https://doi.org/10.5281/zenodo.24741562). This deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
