@@ -1,0 +1,17 @@
+Copyright (c) 2026 Dale James Raymond.
+
+The author-owned manuscript, TeX sources, documentation, certificate
+programs and data in this distribution are licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0), to the extent
+of the author's rights.
+
+Licence summary: https://creativecommons.org/licenses/by/4.0/
+Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Give appropriate credit, provide a link to the licence, and indicate
+whether changes were made. No endorsement is implied by attribution.
+
+Third-party material retains its original rights and licence notices.
+The CC BY notice does not relicense cited publications or external
+software dependencies, including Python, NumPy, FLINT/Arb, SciPy, mpmath,
+SymPy or TeX. Their applicable licences remain in force.

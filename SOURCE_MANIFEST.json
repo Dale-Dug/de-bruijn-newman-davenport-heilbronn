@@ -1,0 +1,451 @@
+{
+  "doi": "10.5281/zenodo.24765246",
+  "archive": "Exact_Newman_Constant_Davenport_Heilbronn_v1_0_1.zip",
+  "archive_sha256": "a24064e0bcc726948a4f890ccab8b8d32a7d4f515b264901f63562adf8681406",
+  "files": {
+    "source/completed/package/dh_afe_bridge_pilot/certify_afe_error.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_bridge_pilot/certify_afe_error.py"
+      ],
+      "sha256": "c8372c268d10e750b6c82d3b7209b0937ddae7e791dae7423a8d4f9861083a23",
+      "bytes": 3617
+    },
+    "source/completed/package/dh_afe_bridge_pilot/certify_pilot.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_bridge_pilot/certify_pilot.py"
+      ],
+      "sha256": "33358d7e85112350800c8be46e91b4fc3ba7602c76414ae5221a6162a91b26b7",
+      "bytes": 13975
+    },
+    "source/completed/package/dh_afe_bridge_pilot/certify_right_half_plane_interface.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_bridge_pilot/certify_right_half_plane_interface.py"
+      ],
+      "sha256": "936cd69e740215e232412132fce48ba4a488bd2054ee448a6d6466fdb1a2c0ed",
+      "bytes": 1842
+    },
+    "source/completed/package/dh_afe_bridge_pilot/fft_core.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_bridge_pilot/fft_core.py"
+      ],
+      "sha256": "c6eee398008fca33fef80ea8800769ee72f65525441667519b5085d7058f1599",
+      "bytes": 2113
+    },
+    "source/completed/package/dh_afe_fast/bridge_geometry.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/bridge_geometry.py"
+      ],
+      "sha256": "63fa842d7ed1dd740c53502f380ee23672c29d863c254c97f457f7d474bec293",
+      "bytes": 5160
+    },
+    "source/completed/package/dh_afe_fast/certify_centered_interpolation.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/certify_centered_interpolation.py"
+      ],
+      "sha256": "61513baa7b09ee6dbae62f625167ddc44c760cacf7fb9eb4306ef12340811471",
+      "bytes": 1132
+    },
+    "source/completed/package/dh_afe_fast/independent_winding_audit.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/independent_winding_audit.py"
+      ],
+      "sha256": "542c4e4a64880a5d9a38cda4399de74032a15a67d27afe84461dc0d0628e39d8",
+      "bytes": 10467
+    },
+    "source/completed/package/dh_afe_fast/local_afe.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/local_afe.py"
+      ],
+      "sha256": "6e20a287741b1e22128d9853481e7dbba84838453eec6eb8cf6e11ea2c4719f7",
+      "bytes": 1174
+    },
+    "source/completed/package/dh_afe_fast/model_bounds.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/model_bounds.py"
+      ],
+      "sha256": "0eed7a643240bc601945d28c3666baa86a1493d794adf8d64c830273f0d7efce",
+      "bytes": 7426
+    },
+    "source/completed/package/dh_afe_fast/plan_full_bridge.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/plan_full_bridge.py"
+      ],
+      "sha256": "44e65b8233b76e1734f391546445f0e05a579ff9f34b48e471d5b6fdb228cde0",
+      "bytes": 1424
+    },
+    "source/completed/package/dh_afe_fast/production.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/production.py"
+      ],
+      "sha256": "f8f149a10b771b9297e6d5a3085112d53e5a3a8c4579cf56c5432394b01a0904",
+      "bytes": 10210
+    },
+    "source/completed/package/dh_afe_fast/run_validated_bridge.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/run_validated_bridge.py"
+      ],
+      "sha256": "12e944e338eec59fd69eb680593ff9f1d1479b96535eea764e874ac207250654",
+      "bytes": 11028
+    },
+    "source/completed/package/dh_afe_fast/validate_direct.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/validate_direct.py"
+      ],
+      "sha256": "411ec78c98825d6fae767e84e9a9bcb71f9f27aa7c92e0898c110d1b2bf40566",
+      "bytes": 8188
+    },
+    "source/completed/package/dh_afe_fast/validate_model_bounds.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/validate_model_bounds.py"
+      ],
+      "sha256": "ab574ae97294a4ec29e0b9381d9b79ce95d5837ff9ef2892efedd0749baef8ea",
+      "bytes": 2515
+    },
+    "source/completed/package/dh_afe_fast/verify_logarithm_table.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_fast/verify_logarithm_table.py"
+      ],
+      "sha256": "75c4896500ab4ba02edb361a4a0eb476f41803d6ff6f7834746822988872edd8",
+      "bytes": 1145
+    },
+    "source/completed/package/dh_afe_refine/audit_patched.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_refine/audit_patched.py"
+      ],
+      "sha256": "02a499b2f2721b3183436732f53addf9c4b3c3921895383d6774ecfe7f9f5a3c",
+      "bytes": 6462
+    },
+    "source/completed/package/dh_afe_refine/patch_block.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_refine/patch_block.py"
+      ],
+      "sha256": "4002241f36531925d98afe2e252a4a75605099e852709dfd2e9ced4d8299017a",
+      "bytes": 3477
+    },
+    "source/completed/package/dh_afe_refine/refine_direct.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_afe_refine/refine_direct.py"
+      ],
+      "sha256": "b76ee8969b8076f20c8ebf9d57d75cf9216a4dee31d59880186e5ee6ac9e9ea7",
+      "bytes": 9580
+    },
+    "source/completed/package/dh_analytic/dh_collision.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_analytic/dh_collision.py"
+      ],
+      "sha256": "fbf253756c7aa807f0eab8b3d78e9f1279ea85790a344172cfa82c2102b2b16b",
+      "bytes": 5211
+    },
+    "source/completed/package/dh_analytic/dh_low_census.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_analytic/dh_low_census.py"
+      ],
+      "sha256": "29aeb1017d4c719349b33878043a84a202715461a97b9cb03be4df7c18edcd27",
+      "bytes": 5523
+    },
+    "source/completed/package/dh_analytic/dh_marked_endpoint.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_analytic/dh_marked_endpoint.py"
+      ],
+      "sha256": "13daf0ef88001addec8bf494d66f2c3cecf0b064fb84f4ecab45d267efbf51f4",
+      "bytes": 2155
+    },
+    "source/completed/package/dh_analytic/dh_moving_disks.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_analytic/dh_moving_disks.py"
+      ],
+      "sha256": "6a092000349be74fe9599f339905e7750a2728002e20e0317c2ae369981e39b2",
+      "bytes": 2759
+    },
+    "source/completed/package/dh_analytic/dh_strip.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_analytic/dh_strip.py"
+      ],
+      "sha256": "5fd9b1bf9a6a52355360bc7a71bd5db4440273844c799f8c035a786cc5f2c21a",
+      "bytes": 2254
+    },
+    "source/completed/package/dh_bridge/dh_crosscheck.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_bridge/dh_crosscheck.py"
+      ],
+      "sha256": "cda8092682d276600cea1d554bd3f53307f093bc2c0f410994191dc18d0ca847",
+      "bytes": 1696
+    },
+    "source/completed/package/dh_bridge/dh_fft_bridge.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_bridge/dh_fft_bridge.py"
+      ],
+      "sha256": "2c530145e866582ca1cbaac8a0c27e0d6ddb8ec246b80f1ab49937552b1cc452",
+      "bytes": 9757
+    },
+    "source/completed/package/dh_bridge/dh_fft_rounding.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_bridge/dh_fft_rounding.py"
+      ],
+      "sha256": "6045f35c0d6be5244a2a144f84bc9deae2ceff07de50e1dcd5c8d3cfa3224401",
+      "bytes": 4486
+    },
+    "source/completed/package/dh_bridge/dh_kernel.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_bridge/dh_kernel.py"
+      ],
+      "sha256": "6169ecb3a2617c7003d34f24b2db54d431dae9af04a29e88dc56490c0d90bd3e",
+      "bytes": 2359
+    },
+    "source/completed/package/dh_bridge/dh_quadrature.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_bridge/dh_quadrature.py"
+      ],
+      "sha256": "e0dfbf01f56ad5d7fa5e491cba355e49c9fa5927a210c06c9e170ec30d62403d",
+      "bytes": 2227
+    },
+    "source/completed/package/dh_exact_bridge/dh_crosscheck.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_bridge/dh_crosscheck.py"
+      ],
+      "sha256": "f20af975dbf4e88b228af6c35dbf8eb5e374382fdc6a86aa2501b1c863ea6e76",
+      "bytes": 1703
+    },
+    "source/completed/package/dh_exact_bridge/dh_fft_bridge.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_bridge/dh_fft_bridge.py"
+      ],
+      "sha256": "790c3467794e81ca026fb6aa2eb401892b49eab86c98fb264d0cd12e79667f9e",
+      "bytes": 9788
+    },
+    "source/completed/package/dh_exact_bridge/dh_fft_rounding.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_bridge/dh_fft_rounding.py"
+      ],
+      "sha256": "8d4a8c1d80c7ffd8bb2bc98950304fd180556ced1d86709201bf5c64d7d59f3d",
+      "bytes": 4486
+    },
+    "source/completed/package/dh_exact_bridge/dh_kernel.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_bridge/dh_kernel.py"
+      ],
+      "sha256": "74313f9d8e4cb917b661f6288866b6825664a88088b1b3b2f52ffffe4decc006",
+      "bytes": 2371
+    },
+    "source/completed/package/dh_exact_bridge/dh_quadrature.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_bridge/dh_quadrature.py"
+      ],
+      "sha256": "2c5a8ab6a60ddf2c51a49ed3b6b55ebca356472edba532858087a083be7bc501",
+      "bytes": 2252
+    },
+    "source/completed/package/dh_exact_energy/certify_full_torus_obstruction.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_energy/certify_full_torus_obstruction.py"
+      ],
+      "sha256": "e2876e438cc71656a934768e2e87d0bc19228a1348fedfe7971fb75c7da1259b",
+      "bytes": 3512
+    },
+    "source/completed/package/dh_exact_tail/certify_bohr_obstruction.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_bohr_obstruction.py"
+      ],
+      "sha256": "6e6e7b85512e9e86ce5adb28a70ee924c9e72e7ec633408f40d6baffa5d43643",
+      "bytes": 2343
+    },
+    "source/completed/package/dh_exact_tail/certify_exact_target_afe.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_exact_target_afe.py"
+      ],
+      "sha256": "28001c86ac7542f916560257f4f5ff331bf744f5eeb74157579b72854c1cb68b",
+      "bytes": 3482
+    },
+    "source/completed/package/dh_exact_tail/certify_exact_target_tail.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_exact_target_tail.py"
+      ],
+      "sha256": "2264519bc46e269c0263166cf5d825c193763d87d9249d5f82f7a54299a7b18d",
+      "bytes": 3605
+    },
+    "source/completed/package/dh_exact_tail/certify_improved_tail.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_improved_tail.py"
+      ],
+      "sha256": "bcdaf36e49a30ac6be348c64046712128e61ff097996f9ec6422170e671cf3a9",
+      "bytes": 4094
+    },
+    "source/completed/package/dh_exact_tail/certify_left_boundary.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_left_boundary.py"
+      ],
+      "sha256": "a5c36e22f158b51ec408803d8492432d0b3e7523998d1f4208cedce3e5f6da58",
+      "bytes": 4249
+    },
+    "source/completed/package/dh_exact_tail/certify_low_height_afe.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_low_height_afe.py"
+      ],
+      "sha256": "7d36124e4eb6751b382ddf122b904515e925b8bec53e76e6b7dc7028603dfb04",
+      "bytes": 3466
+    },
+    "source/completed/package/dh_exact_tail/certify_mobius_boundary.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_mobius_boundary.py"
+      ],
+      "sha256": "b76d9b73397bfcc6d6f7dba1b49736a0e06ecf6360a16ed8f6dadd81506471a6",
+      "bytes": 6657
+    },
+    "source/completed/package/dh_exact_tail/certify_upper_boundary.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_upper_boundary.py"
+      ],
+      "sha256": "95ba0f2fa19a56451796df890e8e4c0b93b7bf1ec2a3b5386b074b4b8fb8cbf6",
+      "bytes": 2329
+    },
+    "source/completed/package/dh_exact_tail/certify_upper_boundary_low.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_exact_tail/certify_upper_boundary_low.py"
+      ],
+      "sha256": "5af20c4fbe25f839f03ee4a7344c5f5c66110af0323da7a6dde10d60ff061fae",
+      "bytes": 2319
+    },
+    "source/completed/package/dh_fast_math/certify_fast_elementary.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_fast_math/certify_fast_elementary.py"
+      ],
+      "sha256": "717ceafa2c71bc89dd1edfda28c72a31e45b1f42c85af2494c7fb950d4bad06b",
+      "bytes": 5751
+    },
+    "source/completed/package/dh_fast_math/fast_elementary.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_fast_math/fast_elementary.py"
+      ],
+      "sha256": "5ea34b4b9c57f74db4ca54cbd11104c34da259282f78115fd38efe8e64905bc4",
+      "bytes": 3692
+    },
+    "source/completed/package/dh_zero_example/certify_initial_zero.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/dh_zero_example/certify_initial_zero.py"
+      ],
+      "sha256": "ab41743b021d815437df4e17e27cddc1697e849cb8aa7adc5c9ea086e14a6bbf",
+      "bytes": 3735
+    },
+    "source/completed/package/grh_status/certify_uniform_upper.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/grh_status/certify_uniform_upper.py"
+      ],
+      "sha256": "4794d2777ed794815542bbafdf9b381d7453af4d1c713d75ee44ee2fcdae3c5d",
+      "bytes": 5778
+    },
+    "source/completed/package/q15_audit/DH_Initial_Strip.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/q15_audit/DH_Initial_Strip.py"
+      ],
+      "sha256": "5e112444a7b190b537a90817590a0b7215b4e80a8413ef5a82914c4341e1634c",
+      "bytes": 5405
+    },
+    "source/completed/package/replay_checks.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/replay_checks.py"
+      ],
+      "sha256": "9b386c16dd10979a6974fef44b51fc759be69fd780c845c70514c14ad133c9f4",
+      "bytes": 5141
+    },
+    "source/completed/package/verify_manifest.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Exact_Constant_Certificate_20261203.zip",
+        "package/verify_manifest.py"
+      ],
+      "sha256": "4727e8bc9f2c4abde54f684eb4860172816ced7292a6789a3ba7f709ff0031fc",
+      "bytes": 1107
+    },
+    "source/post_audit/assembly/verify_assembly_parameters.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Post_Codex_Independent_Audit_Bundle_20261203.zip",
+        "assembly/verify_assembly_parameters.py"
+      ],
+      "sha256": "b6e324da4afe50065f34a8eea062dbc699abba375117559f05ee6cae9d815d61",
+      "bytes": 5120
+    },
+    "source/post_audit/audit_local_afe.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/frozen/Raymond_DH_Post_Codex_Independent_Audit_Bundle_20261203.zip",
+        "audit_local_afe.py"
+      ],
+      "sha256": "10a36274747cc0898030325fcae91288220cc88de996bb4e0bb8817c671fa13e",
+      "bytes": 3286
+    },
+    "source/release/LICENSE.txt": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/LICENSE.txt"
+      ],
+      "sha256": "0123a1d25c3a9b01ed1f3b6352ca62aca8d9152e9c54bb11bcd3479929ef3ef3",
+      "bytes": 815
+    },
+    "source/release/verification/final_review/afe_scalar_recheck.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/final_review/afe_scalar_recheck.py"
+      ],
+      "sha256": "8f09a9d11a6de906c17a47eebaa29d9b3945ad4575e97b440ac1237f28637d5b",
+      "bytes": 4268
+    },
+    "source/release/verification/requirements.txt": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/requirements.txt"
+      ],
+      "sha256": "3d056150aa0ae863f8588db17b56e7fce7601e94ba115ae95531ddf79db83c6b",
+      "bytes": 279
+    },
+    "source/release/verification/verify_publication.py": {
+      "members": [
+        "Exact_Newman_Constant_Davenport_Heilbronn/verification/verify_publication.py"
+      ],
+      "sha256": "c739dd86dba9d38d5532df7b5391eb4644a094003a4f5aaf67bc08d7ae87b649",
+      "bytes": 8076
+    }
+  }
+}

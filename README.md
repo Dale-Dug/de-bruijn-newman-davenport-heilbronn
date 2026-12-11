@@ -18,3 +18,9 @@ The contribution is the global exclusion: the proof shows that no quartet at any
 Version 1.1.0 clarifies the passage from the polynomial flows to the full heat flow in Theorem 8.4, updates related work, and acknowledges Pedro J. Cáceres for checking that argument. The result and computational certificates are unchanged. Read the standalone revised PDF; the unchanged supplement retains the earlier PDF for reproducibility.
 
 The marked-quartet contraction method was developed in the companion [Epstein zeta paper](https://doi.org/10.5281/zenodo.24741562). This deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Checker source for reviewers
+
+Start with the [paper-to-code map](REVIEW_MAP.md) for line links. The [source tree](source/) contains byte-for-byte copies of selected public checker and consumer code. No certificate arrays, receipts, archives or bundled runtimes are in this tree. Follow the Zenodo release's reproducibility guide for executable checks.
+
+Run `python3 check_source.py` to verify the mirror's [source manifest](SOURCE_MANIFEST.json), or pass the pinned Zenodo ZIP as an argument to compare every file against its archive member. This checks source identity, not the proof or numerical replay.
